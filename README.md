@@ -3,7 +3,7 @@ What's good, it's jaku!
 ----------
 school   : University of Waterloo 🪿
 program  : nanotechnology engineer 🤓
-status   : looking for winter/spring 2027 internships!
+status   : Inc Thermo Fisher Scientific (Lab Automation)
 projects : wip (ಥ_ಥ)
 exp.     : wip (╥﹏╥)
 ----------
